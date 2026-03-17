@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dhanush | Developer Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#0d1117;color:#e6edf3;scroll-behavior:smooth}
+
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 50px;background:#010409;border-bottom:1px solid #30363d;position:sticky;top:0;z-index:1000}
+header h2{color:#58a6ff}
+nav a{margin:0 15px;color:#e6edf3;text-decoration:none;font-weight:500;position:relative}
+nav a::after{content:'';position:absolute;width:0;height:2px;background:#58a6ff;left:0;bottom:-5px;transition:0.3s}
+nav a:hover::after{width:100%}
+
+.hero{display:flex;flex-direction:column;align-items:center;text-align:center;padding:100px 20px}
+.hero h1{font-size:52px}
+.hero span{color:#58a6ff}
+.hero p{color:#8b949e;margin-top:10px;max-width:650px}
+.hero img{width:200px;height:200px;object-fit:cover;border-radius:50%;border:4px solid #58a6ff;margin-top:25px;transition:0.4s}
+.hero img:hover{transform:scale(1.1);box-shadow:0 0 25px #58a6ff}
+
+.btn{margin-top:25px;padding:12px 30px;background:#58a6ff;border:none;border-radius:6px;color:#0d1117;font-weight:bold;cursor:pointer;transition:0.3s}
+.btn:hover{background:#1f6feb;transform:scale(1.05);box-shadow:0 0 15px #58a6ff}
+
+section{padding:80px 20px;text-align:center}
+.section-title{font-size:34px;margin-bottom:35px;color:#58a6ff}
+
+.card{background:#161b22;border:1px solid #30363d;padding:25px;border-radius:12px;margin:15px auto;max-width:900px;transition:0.4s}
+.card:hover{transform:translateY(-10px) scale(1.02);border-color:#58a6ff;box-shadow:0 0 20px rgba(88,166,255,0.3)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
+
+.progress{background:#30363d;border-radius:10px;overflow:hidden;margin:12px 0}
+.progress div{height:10px;background:linear-gradient(90deg,#58a6ff,#1f6feb);transition:width 1s}
+
+.timeline{border-left:2px solid #58a6ff;padding-left:20px;text-align:left;max-width:800px;margin:auto}
+.timeline-item{margin-bottom:25px;position:relative}
+.timeline-item::before{content:'';position:absolute;left:-10px;top:5px;width:15px;height:15px;background:#58a6ff;border-radius:50%}
+
+.badge{display:inline-block;padding:5px 10px;background:#58a6ff;color:#0d1117;border-radius:5px;font-size:12px;margin-top:8px}
+
+footer{text-align:center;padding:20px;background:#010409;border-top:1px solid #30363d;color:#8b949e}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>Dhanush</h2>
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#experience">Experience</a>
+<a href="#achievements">Achievements</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Hello, I'm <span>Dhanush</span></h1>
+<p><strong>Frontend & Backend Developer | Coding Enthusiast</strong></p>
+<p>I specialize in writing clean, efficient code and building responsive, scalable web applications with strong focus on performance and user experience.</p>
+<a href="resume.pdf" download class="btn">Download Resume</a>
+<img src="dhanush.jpg" alt="Profile Photo">
+</section>
+
+<section id="about">
+<h2 class="section-title">About Me</h2>
+<div class="card">
+<p>I am a passionate developer with a strong foundation in programming, frontend, and backend development. I enjoy solving complex problems and building real-world applications. My goal is to create efficient, scalable, and user-friendly software solutions while continuously learning and adapting to new technologies.</p>
+</div>
+</section>
+
+<section id="skills">
+<h2 class="section-title">Technical Skills</h2>
+<div class="card">
+<p>Python</p><div class="progress"><div style="width:90%"></div></div>
+<p>JavaScript</p><div class="progress"><div style="width:75%"></div></div>
+<p>HTML & CSS</p><div class="progress"><div style="width:90%"></div></div>
+<p>MySQL</p><div class="progress"><div style="width:70%"></div></div>
+</div>
+</section>
+
+<section id="projects">
+<h2 class="section-title">Projects</h2>
+<div class="grid">
+<div class="card">
+<h3>Speech Emotion Recognition</h3>
+<p>AI-based system to detect human emotions from speech using machine learning techniques.</p>
+<span class="badge">AI</span>
+</div>
+<div class="card">
+<h3>AI Customer Support Chatbot</h3>
+<p>Automated chatbot designed to respond to user queries efficiently and reduce manual workload.</p>
+<span class="badge">AI</span>
+</div>
+<div class="card">
+<h3>Portfolio Website</h3>
+<p>Fully responsive personal portfolio website with modern UI and interactive features.</p>
+<span class="badge">Web</span>
+</div>
+</div>
+</section>
+
+<section id="experience">
+<h2 class="section-title">Experience</h2>
+<div class="timeline">
+<div class="timeline-item">
+<h4>Student Developer</h4>
+<p>Worked on multiple projects focusing on coding, frontend UI, and backend logic implementation.</p>
+</div>
+<div class="timeline-item">
+<h4>Web Development</h4>
+<p>Built responsive web applications and implemented database-driven backend systems.</p>
+</div>
+</div>
+</section>
+
+<section id="achievements">
+<h2 class="section-title">Achievements</h2>
+<div class="card">
+<ul style="text-align:left">
+<li>Successfully developed AI-based and web-based projects</li>
+<li>Strong problem-solving and coding skills</li>
+<li>Continuously learning modern frontend and backend technologies</li>
+</ul>
+</div>
+</section>
+
+<section id="contact">
+<h2 class="section-title">Contact</h2>
+<div class="card">
+<p><strong>Email:</strong> dhanushscsda2024@sankara.ac.in</p>
+<p><strong>Phone:</strong> 9003455058</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Dhanush | Developer Portfolio</p>
+</footer>
+
+</body>
+</html>
