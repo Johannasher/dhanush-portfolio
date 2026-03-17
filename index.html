@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dhanush | Elite Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#0d1117;color:#e6edf3;scroll-behavior:smooth}
+
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 50px;background:#010409;border-bottom:1px solid #30363d;position:sticky;top:0;z-index:1000}
+header h2{color:#58a6ff}
+nav a{margin:0 15px;color:#e6edf3;text-decoration:none;position:relative}
+nav a::after{content:'';position:absolute;width:0;height:2px;background:#58a6ff;left:0;bottom:-5px;transition:0.3s}
+nav a:hover::after{width:100%}
+
+.hero{display:flex;flex-direction:column;align-items:center;text-align:center;padding:100px 20px}
+.hero h1{font-size:52px}
+.hero span{color:#58a6ff}
+.hero p{color:#8b949e;margin-top:10px;max-width:650px}
+.hero img{width:200px;height:200px;object-fit:cover;border-radius:50%;border:4px solid #58a6ff;margin-top:25px;transition:0.4s}
+.hero img:hover{transform:scale(1.1);box-shadow:0 0 25px #58a6ff}
+
+.btn{margin-top:25px;padding:12px 30px;background:#58a6ff;border:none;border-radius:6px;color:#0d1117;font-weight:bold;cursor:pointer;transition:0.3s}
+.btn:hover{background:#1f6feb;transform:scale(1.05);box-shadow:0 0 15px #58a6ff}
+
+section{padding:80px 20px;text-align:center;opacity:0;transform:translateY(40px);transition:1s}
+section.show{opacity:1;transform:translateY(0)}
+
+.section-title{font-size:34px;margin-bottom:35px;color:#58a6ff}
+
+.card{background:#161b22;border:1px solid #30363d;padding:25px;border-radius:12px;margin:15px auto;max-width:900px;transition:0.4s}
+.card:hover{transform:translateY(-10px) scale(1.02);border-color:#58a6ff;box-shadow:0 0 20px rgba(88,166,255,0.3)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
+
+.progress{background:#30363d;border-radius:10px;overflow:hidden;margin:12px 0}
+.progress div{height:10px;background:linear-gradient(90deg,#58a6ff,#1f6feb);animation:grow 2s ease-out forwards}
+@keyframes grow{from{width:0}to{width:var(--width)}}
+
+.timeline{border-left:2px solid #58a6ff;padding-left:20px;text-align:left;max-width:800px;margin:auto}
+.timeline-item{margin-bottom:25px;position:relative}
+.timeline-item::before{content:'';position:absolute;left:-10px;top:5px;width:15px;height:15px;background:#58a6ff;border-radius:50%}
+
+.badge{display:inline-block;padding:5px 10px;background:#58a6ff;color:#0d1117;border-radius:5px;font-size:12px;margin-top:8px}
+
+footer{text-align:center;padding:20px;background:#010409;border-top:1px solid #30363d;color:#8b949e}
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>Dhanush</h2>
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#experience">Experience</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero show">
+<h1>Hello, I'm <span>Dhanush</span></h1>
+<p><strong>Frontend & Backend Developer</strong></p>
+<p>I build modern, scalable, and efficient web applications with clean code and user-focused design.</p>
+<a href="E:\dhanush-portfolio\resume.pdf.pdf" download class="btn">Download Resume</a>
+<img src="E:\dhanush-portfolio\dhanush.jpg.jpeg" alt="Profile">
+</section>
+
+<section id="about">
+<h2 class="section-title">About Me</h2>
+<div class="card">
+<p>
+I'm <strong>Dhanush</strong>, a passionate <span style="color:#58a6ff">Full-Stack Developer</span> 
+who thrives on turning ideas into impactful digital experiences. My journey began with curiosity 
+for how websites work, and over time, I mastered both frontend and backend technologies to build 
+scalable, user-friendly applications.
+</p>
+<p>
+With expertise in <strong>Python, JavaScript, HTML/CSS, and MySQL</strong>, I enjoy crafting clean 
+code and intuitive designs. I believe technology should not only solve problems but also create 
+delightful experiences for users.
+</p>
+<p>
+Beyond coding, I’m a lifelong learner who loves exploring AI-driven solutions, experimenting with 
+new frameworks, and collaborating on projects that push boundaries. My goal is to contribute to 
+innovative systems that make a real-world difference.
+</p>
+<p>
+When I’m not coding, you’ll find me exploring tech trends, mentoring peers, or brainstorming 
+creative ideas for my next project. <em>"Code is like art — every line tells a story."</em>
+</p>
+</div>
+</section>
+
+<section id="skills">
+<h2 class="section-title">Skills</h2>
+<div class="card">
+<p><i class="fab fa-python"></i> Python</p>
+<div class="progress"><div style="--width:90%"></div></div>
+<p><i class="fab fa-js"></i> JavaScript</p>
+<div class="progress"><div style="--width:75%"></div></div>
+<p><i class="fab fa-html5"></i> HTML & CSS</p>
+<div class="progress"><div style="--width:90%"></div></div>
+<p><i class="fas fa-database"></i> MySQL</p>
+<div class="progress"><div style="--width:70%"></div></div>
+</div>
+</section>
+
+<section id="projects">
+<h2 class="section-title">Projects</h2>
+<div class="grid">
+<div class="card" onclick="openLink('https://github.com/')">
+<h3><i class="fas fa-microphone"></i> Speech Emotion Recognition</h3>
+<p>AI-based emotion detection system.</p>
+<span class="badge">AI</span>
+</div>
+<div class="card" onclick="openLink('https://github.com/')">
+<h3><i class="fas fa-robot"></i> AI Chatbot</h3>
+<p>Automated chatbot for queries.</p>
+<span class="badge">AI</span>
+</div>
+</div>
+</section>
+
+<section id="experience">
+<h2 class="section-title">Experience</h2>
+<div class="timeline">
+<div class="timeline-item">
+<h4><i class="fas fa-code"></i> Developer</h4>
+<p>Worked on frontend & backend projects, delivering scalable solutions and clean user interfaces.</p>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<h2 class="section-title">Contact</h2>
+<div class="card">
+<p><i class="fas fa-envelope"></i> Email: <strong>sdhanushsanjai@gmail.com</strong></p>
+<p><i class="fas fa-phone"></i> Mobile: <strong>9003455058</strong></p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Dhanush | Crafted with passion 💻</p>
+</footer>
+
+<script>
+function openLink(url){window.open(url,'_blank')}
+
+const sections=document.querySelectorAll('section');
+window.addEventListener('scroll',()=>{
+sections.forEach(sec=>{
+const top=window.scrollY;
+const offset=sec.offsetTop-200;
+const height=sec.offsetHeight;
+if(top>=offset && top<offset+height){sec.classList.add('show')}
+})
+})
+</script>
+
+</body>
+</html>
